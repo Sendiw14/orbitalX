@@ -1,0 +1,1 @@
+export { SatelliteDetail } from './SatelliteDetail';
