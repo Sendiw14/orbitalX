@@ -1,5 +1,23 @@
 # OrbitalX Development Instructions
 
+## Quick Start
+
+```bash
+# Install dependencies
+npm install
+
+# Development
+npm run dev          # http://localhost:3000
+
+# Production
+npm run build
+npm run start
+
+# Verification
+npm run type-check   # TypeScript validation
+npm run lint         # ESLint validation
+```
+
 ## Project Overview
 OrbitalX is a production-ready satellite intelligence platform built with Next.js 14, TypeScript, Three.js/React Three Fiber, and TailwindCSS.
 
